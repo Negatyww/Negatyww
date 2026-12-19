@@ -31,7 +31,7 @@ currently_building:
 | Project | Description |
 |---|---|
 | [Lag Test Studio](https://github.com/Negatyww/lag-test) | Browser-based GPU and CPU stress testing |
-| Suspicion | Minecraft Fabric client project |
+| [Suspicion](https://github.com/Negatyww/suspicion) | Minecraft Fabric client project |
 
 ## `$ technologies`
 
