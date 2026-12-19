@@ -30,8 +30,8 @@ currently_building:
 
 | Project | Description |
 |---|---|
-| [Lag Test Studio](https://github.com/Negatyww/lag-test) | Browser-based GPU and CPU stress testing |
 | [Suspicion](https://github.com/Negatyww/suspicion) | Minecraft Fabric client project |
+| [Lag Test Studio](https://github.com/Negatyww/lag-test) | Browser-based GPU and CPU stress testing |
 | [Cash RNG](https://github.com/Negatyww/cashrng) | Abandoned for now. Simple RNG game that I made to play with my friends.
 
 ## `$ technologies`
