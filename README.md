@@ -31,6 +31,7 @@ currently_building:
 | Project | Description |
 |---|---|
 | [Suspicion](https://github.com/Negatyww/suspicion) | Minecraft Fabric client project |
+| [Aqua Client](https://github.com/Negatyww/aqua-client) | ThunderHack fork for 1.20.1 (26.3 soon) |
 | [Lag Test Studio](https://github.com/Negatyww/lag-test) | Browser-based GPU and CPU stress testing |
 | [Cash RNG](https://github.com/Negatyww/cashrng) | Abandoned for now. Simple RNG game that I made to play with my friends.
 
