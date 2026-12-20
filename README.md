@@ -22,6 +22,7 @@ interests:
   - Android
   - Performance testing
 currently_building:
+  - Aqua Client
   - Lag Test Studio
   - Suspicion
 ```
